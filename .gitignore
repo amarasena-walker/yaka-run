@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Tooling & OS
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+playwright-report/
+test-results/

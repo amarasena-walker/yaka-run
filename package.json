@@ -1,0 +1,22 @@
+{
+  "name": "sugathadasa-sprint",
+  "version": "1.0.0",
+  "description": "SUGATHADASA SPRINT: Sri Lanka - Premium 3D Webcam-Controlled Athletics Racing Game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.34",
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/three": "^0.183.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}

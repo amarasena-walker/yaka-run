@@ -1,0 +1,48 @@
+:root {
+  /* Rich Warm Sri Lankan Heritage & Stadium Palette (No dull ash) */
+  --color-primary: #9e1840;
+  --color-primary-dark: #5c0d26;
+  --color-gold: #f2be38;
+  --color-cream: #fff6e5;
+  --color-charcoal: #14090d;
+  --color-track: #b83c38;
+  --color-field: #256d43;
+  --color-surface: #251018;
+  --color-surface-elevated: #361723;
+  --color-text: #fffaf2;
+  --color-muted: #e2cfa8;
+
+  /* Semantic Aliases */
+  --bg-glass: rgba(24, 9, 15, 0.82);
+  --bg-glass-strong: rgba(20, 7, 12, 0.96);
+  --border-glass: rgba(242, 190, 56, 0.24);
+  --border-gold: rgba(242, 190, 56, 0.65);
+  --accent-maroon: var(--color-primary);
+  --accent-gold: var(--color-gold);
+  --accent-emerald: #2ea45f;
+  --accent-sky: #fff6e5;
+  --accent-rose: #e64553;
+  --text-main: var(--color-text);
+  --text-muted: var(--color-muted);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Manrope', 'Noto Sans Sinhala', 'Iskoola Pota', 'Nirmala UI', system-ui, sans-serif;
+  --font-sans: 'Inter', 'Manrope', 'Noto Sans Sinhala', 'Iskoola Pota', 'Nirmala UI', system-ui, sans-serif;
+  --font-sinhala: 'Noto Sans Sinhala', 'Iskoola Pota', 'Nirmala UI', sans-serif;
+
+  /* Spacing Scale (8px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-8: 48px;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --shadow-card: 0 20px 52px rgba(10, 3, 6, 0.65);
+}
